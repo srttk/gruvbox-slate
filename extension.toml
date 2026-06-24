@@ -1,0 +1,21 @@
+id = "gruvbox-slate"
+name = "Gruvbox Slate"
+version = "0.0.1"
+schema_version = 1
+description = "Gruvbox Slate theme based on Gruvbox Hard"
+repository = ""
+authors = ["Sarath <sarath.tk@gmx.com>"]
+themes = ["themes/gruvbox-slate.json", "themes/gruvbox-slate-blurred.json"]
+icon_themes = []
+languages = []
+capabilities = []
+
+[lib]
+
+[grammars]
+
+[language_servers]
+
+[context_servers]
+
+[slash_commands]
